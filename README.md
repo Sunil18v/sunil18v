@@ -1,152 +1,155 @@
+
+<!-- ========== HERO SECTION ========== -->
+
 <div align="center">
 
-# SUNIL KUMAR KAMBAR
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9A7&height=220&section=header&text=SUNIL%20KUMAR%20KAMBAR&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Power%20BI%20Developer%20%7C%20Business%20Analyst&descAlignY=58&descSize=16" width="100%"/>
 
-### Data Analyst | Power BI Developer | Business Analyst
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+Into+Insights;Building+Interactive+Power+BI+Dashboards;SQL+%7C+Python+%7C+Excel+%7C+Power+BI;Learning+Every+Day+%7C+Growing+Every+Day" />
 
-Artificial Intelligence & Machine Learning Engineer
+<br>
 
-<p>
 <a href="https://linkedin.com/in/sunil-kumar-b77365319">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:sunilkumarkambar205@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 <a href="https://github.com/Sunil18v">
-<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github"/>
 </a>
-</p>
+
+<img src="https://komarev.com/ghpvc/?username=Sunil18v&label=Profile%20Views&color=00C9A7&style=flat" />
 
 </div>
 
 ---
 
-## PROFESSIONAL SUMMARY
+## 👨‍💻 ABOUT ME
 
-Data Analytics professional with an **Artificial Intelligence & Machine Learning engineering background**, focused on transforming raw data into meaningful business insights.
+Hello! I'm **Sunil Kumar Kambar**, an Artificial Intelligence & Machine Learning Engineering graduate passionate about Data Analytics and Business Intelligence.
 
-Experienced in building analytical solutions using **SQL, Power BI, Excel, Python, DAX, and Power Query**, with hands-on experience in data cleaning, transformation, KPI development, data visualization, and dashboard creation.
+I enjoy exploring datasets, identifying meaningful patterns, and transforming complex information into actionable business insights.
 
-Currently focused on building **business intelligence and data analytics solutions** that help organizations understand performance, identify trends, and make data-driven decisions.
+- 📊 Interested in Data Analytics & Business Intelligence
+- 💻 Skilled in SQL, Python, Excel and Power BI
+- 📈 Experienced in developing interactive dashboards
+- 🧹 Interested in data cleaning and transformation
+- 🎯 Focused on solving real-world business problems
+- 🚀 Continuously learning new technologies
 
----
-
-## CORE SKILLS
-
-| Area                      | Technologies                                                        |
-| ------------------------- | ------------------------------------------------------------------- |
-| **Data Analytics**        | Data Cleaning, EDA, KPI Analysis, Trend Analysis, Business Insights |
-| **Business Intelligence** | Power BI, DAX, Power Query, Data Modeling                           |
-| **Databases**             | SQL, MySQL, Joins, CTEs, Subqueries, Window Functions               |
-| **Programming**           | Python, Pandas, NumPy                                               |
-| **Visualization**         | Power BI, Matplotlib, Seaborn, Excel                                |
-| **Tools**                 | Git, GitHub, VS Code, Jupyter Notebook                              |
+**My Goal:** To become a skilled Data Analyst and contribute to data-driven business decisions.
 
 ---
 
-## TECHNOLOGY STACK
+## 🛠️ TECHNICAL SKILLS
 
 <div align="center">
 
-### Analytics & Programming
+### Programming & Database
 
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,mysql" />
 
-<br><br>
+### Data Analytics & Visualization
 
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Microsoft%20Excel-Analytics-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-Computing-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
+### Power BI Development
+
 <img src="https://img.shields.io/badge/DAX-Data%20Analysis-512BD4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Power%20Query-ETL-107C41?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Modeling-BI-0078D4?style=for-the-badge"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
 
 </div>
 
 ---
 
-# FEATURED PROJECTS
+## 📂 FEATURED PROJECTS
 
-## 01. Crowdfunding Analytics Dashboard
+<div align="center">
 
-**Power BI · DAX · Power Query**
+### 📊 01. Crowdfunding Analytics Dashboard
 
-Business intelligence dashboard developed to analyze crowdfunding campaign performance and funding trends.
+<a href="https://github.com/Sunil18v/Crowd_Funding_Analysis">
+<img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-**Key Contributions**
+</div>
 
-* Designed interactive KPI cards for campaign performance
-* Analyzed successful campaigns, funding, and backer activity
-* Created calculated measures using DAX
-* Implemented dynamic slicers and filters
-* Analyzed campaign performance across categories and goal ranges
-* Developed an interactive business-focused dashboard
+**Technologies:** Power BI | DAX | Power Query
 
-**Key Skills:** `Power BI` `DAX` `Power Query` `KPI Analysis` `Data Visualization`
-
----
-
-## 02. Blinkit Sales Analytics Dashboard
-
-**Power BI · Excel**
-
-Interactive sales analytics solution designed to analyze product, outlet, and category performance.
-
-**Key Contributions**
-
-* Developed sales KPI dashboard
-* Analyzed product-level sales performance
-* Evaluated outlet and category trends
-* Created interactive visual reports
-* Applied filters and slicers for business analysis
-* Presented sales insights through intuitive visualizations
-
-**Key Skills:** `Power BI` `Excel` `Sales Analytics` `Dashboard Development`
+- Developed an interactive crowdfunding analytics dashboard.
+- Analyzed campaign success rates and funding performance.
+- Created KPI measures using DAX.
+- Implemented dynamic slicers and filters.
+- Evaluated campaign categories and funding trends.
 
 ---
 
-## 03. HR Analytics Dashboard
+<div align="center">
 
-**Power BI · DAX · Power Query**
+### 🛒 02. Blinkit Sales Analytics Dashboard
 
-Workforce analytics dashboard focused on employee performance and attrition analysis.
+<a href="https://github.com/Sunil18v/blinkit">
+<img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-**Key Contributions**
+</div>
 
-* Developed Total Employee and Active Employee KPIs
-* Calculated Attrition Count and Attrition Rate
-* Analyzed employee trends across departments
-* Created interactive workforce reporting
-* Developed dynamic DAX measures
-* Designed management-focused HR dashboards
+**Technologies:** Power BI | Excel
 
-**Key Skills:** `HR Analytics` `Power BI` `DAX` `KPI Reporting`
-
----
-
-## 04. Netflix Data Analysis
-
-**Python · Pandas · NumPy · Matplotlib · Seaborn**
-
-Exploratory data analysis project focused on understanding Netflix content trends.
-
-**Key Contributions**
-
-* Cleaned and transformed raw datasets using Pandas
-* Performed exploratory data analysis
-* Analyzed content by year, genre, country, and rating
-* Identified trends and patterns in Netflix content
-* Created visualizations using Matplotlib and Seaborn
-* Generated insights from structured datasets
-
-**Key Skills:** `Python` `Pandas` `NumPy` `EDA` `Data Visualization`
+- Built an interactive sales performance dashboard.
+- Analyzed product and outlet performance.
+- Created sales KPIs and visual reports.
+- Evaluated category-wise business trends.
+- Designed interactive filters and slicers.
 
 ---
 
-# SQL DEVELOPMENT
+<div align="center">
 
-Strong foundation in SQL for analytical and business reporting use cases.
+### 👥 03. HR Analytics Dashboard
+
+</div>
+
+**Technologies:** Power BI | DAX | Power Query | SQL
+
+- Analyzed employee data and workforce trends.
+- Created Total Employees and Active Employees KPIs.
+- Calculated Attrition Count and Attrition Rate.
+- Analyzed employee attrition across departments.
+- Developed management-focused visual reports.
+
+---
+
+<div align="center">
+
+### 🎬 04. Netflix Data Analysis
+
+</div>
+
+**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn
+
+- Cleaned and transformed Netflix datasets.
+- Performed exploratory data analysis.
+- Analyzed movies and TV shows by genre and country.
+- Identified content trends and patterns.
+- Created meaningful data visualizations.
+
+---
+
+## 💾 SQL DEVELOPMENT
+
+I practice SQL to solve real-world data analysis and business reporting problems.
 
 ```sql
 SELECT
@@ -159,221 +162,120 @@ HAVING COUNT(*) > 1
 ORDER BY average_salary DESC;
 ```
 
-### SQL Concepts
+**SQL Skills**
 
-`SELECT`
-
-`WHERE`
-
-`GROUP BY`
-
-`HAVING`
-
-`ORDER BY`
-
-`Aggregate Functions`
-
-`JOINS`
-
-`Subqueries`
-
-`CTEs`
-
-`CASE Statements`
-
-`Window Functions`
-
-`ROW_NUMBER`
-
-`RANK`
-
-`DENSE_RANK`
-
-`LAG`
-
-`LEAD`
+`Joins` `CTEs` `Subqueries` `GROUP BY` `HAVING` `CASE WHEN` `Window Functions` `ROW_NUMBER` `RANK` `DENSE_RANK` `LAG` `LEAD`
 
 ---
 
-# POWER BI DEVELOPMENT
+## 📊 POWER BI DEVELOPMENT
 
-### Data Preparation
-
-**Power Query → Cleaning → Transformation → Data Validation**
-
-### Data Modeling
-
-**Star Schema → Relationships → Fact Tables → Dimension Tables**
-
-### DAX
-
-**Measures → Calculated Columns → Aggregations → Time Intelligence**
-
-### Reporting
-
-**KPIs → Slicers → Filters → Drilldowns → Interactive Dashboards**
-
-### Business Intelligence
-
-**Data → Model → Analysis → Visualization → Business Insights**
+| Development Area | Skills |
+|---|---|
+| Data Preparation | Power Query, Cleaning, Transformation |
+| Data Modeling | Relationships, Star Schema |
+| DAX | Measures, Calculated Columns |
+| Visualization | Charts, Cards, KPIs |
+| Reporting | Slicers, Filters, Drilldowns |
+| Business Intelligence | Insights, Trends, Performance |
 
 ---
 
-# PYTHON FOR DATA ANALYTICS
-
-Currently building practical experience with:
+## 🐍 PYTHON FOR DATA ANALYTICS
 
 ```text
 Python
-│
-├── Pandas
-│   ├── Data Cleaning
-│   ├── Data Transformation
-│   └── Data Analysis
-│
-├── NumPy
-│   ├── Arrays
-│   ├── Numerical Operations
-│   └── Statistical Analysis
-│
-├── Matplotlib
-│   └── Data Visualization
-│
-└── Seaborn
-    └── Statistical Visualization
+  │
+  ├── Pandas
+  │    ├── Data Cleaning
+  │    ├── Data Transformation
+  │    └── Data Analysis
+  │
+  ├── NumPy
+  │    └── Numerical Computing
+  │
+  ├── Matplotlib
+  │    └── Data Visualization
+  │
+  └── Seaborn
+       └── Statistical Visualization
 ```
 
 ---
 
-# CURRENT LEARNING
+## 🎯 CURRENTLY LEARNING
 
-### Advanced SQL
-
-* Advanced joins
-* CTEs
-* Window functions
-* Query optimization
-* Analytical SQL
-
-### Power BI
-
-* Advanced DAX
-* Data modeling
-* Power BI Service
-* Dashboard development
-* Business reporting
-
-### Microsoft Azure
-
-* Cloud fundamentals
-* Data services
-* Azure Data Fundamentals — DP-900 preparation
-
-### Data Engineering
-
-* ETL concepts
-* Data pipelines
-* Cloud data platforms
-* Modern data architecture
+- Advanced SQL & Query Optimization
+- Advanced Power BI & DAX
+- Power BI Service
+- Microsoft Azure Fundamentals (DP-900)
+- ETL & Data Engineering Fundamentals
+- Data Pipelines and Cloud Technologies
 
 ---
 
-# ACHIEVEMENTS
+## 🏆 ACHIEVEMENTS
 
-🏆 **2nd Prize — Karnataka State-Level Mimicry Competition**
-
-📊 **10+ Data Analytics Projects**
-
-📈 **30-Day Power BI Learning Challenge**
-
-🎓 **Artificial Intelligence & Machine Learning Engineering Graduate**
-
-💼 **Data Analytics Training / Internship Experience**
+- 🥈 2nd Prize – Karnataka State-Level Mimicry Competition
+- 📊 Built 10+ Data Analytics Projects
+- 📈 100-Day Power BI Learning Journey
+- 🎓 Artificial Intelligence & Machine Learning Engineering Graduate
+- 💼 Data Analytics Training / Internship Experience
 
 ---
 
-# GITHUB STATISTICS
+## 📈 GITHUB STATISTICS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sunil18v&show_icons=true&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sunil18v&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunil18v&layout=compact&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunil18v&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</div>
+<br><br>
 
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunil18v&hide_border=true&area=true&theme=github-compact"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sunil18v&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
 ---
 
-# CAREER FOCUS
+## 💼 CAREER INTERESTS
 
-I am interested in opportunities where I can apply analytics, business intelligence, and database skills to solve real-world business problems.
+I'm actively interested in opportunities as:
 
-| Target Role            | Primary Skills                            |
-| ---------------------- | ----------------------------------------- |
-| **Data Analyst**       | SQL · Power BI · Excel · Python           |
-| **Power BI Developer** | Power BI · DAX · Power Query              |
-| **Business Analyst**   | KPIs · Reporting · Business Insights      |
-| **BI Analyst**         | Power BI · Data Visualization · Analytics |
-| **SQL Developer**      | SQL · MySQL · Database Analysis           |
+- Data Analyst
+- Business Analyst
+- Power BI Developer
+- Business Intelligence Analyst
+- SQL Developer
 
----
-
-# WHAT I BRING
-
-```text
-Analytical Thinking
-        ↓
-Data Cleaning & Transformation
-        ↓
-SQL & Data Analysis
-        ↓
-Data Modeling
-        ↓
-Power BI & Visualization
-        ↓
-Business Insights
-        ↓
-Data-Driven Decisions
-```
+**Core Strengths:** Analytical Thinking | Problem Solving | Data Visualization | Continuous Learning
 
 ---
 
-# LET'S CONNECT
+## 🤝 LET'S CONNECT
 
 <div align="center">
 
 <a href="https://linkedin.com/in/sunil-kumar-b77365319">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="mailto:sunilkumarkambar205@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 <a href="https://github.com/Sunil18v">
-<img src="https://img.shields.io/badge/GitHub-View%20Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br><br>
 
-**Open to Data Analytics | Business Intelligence | Power BI opportunities**
+### 💡 Turning Data Into Decisions
 
-</div>
+**Analyze | Visualize | Learn | Grow**
 
----
-
-<div align="center">
-
-### Turning Data Into Business Insights
-
-*Analyze · Visualize · Optimize · Decide*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:243B55,100:141E30&height=110&section=footer" width="100%"/>
 
 </div>
